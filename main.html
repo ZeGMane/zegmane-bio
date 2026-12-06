@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZeGMane</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="bg-dots"></div>
+    <div class="mouse-spotlight" id="spotlight"></div>
+    
+    <header class="container">
+        <a href="#home" class="logo">ZeGMane</a>
+        <nav>
+            <ul>
+                <li><a href="#home" class="nav-link active">/home</a></li>
+                <li><a href="#video" class="nav-link">/video</a></li>
+                <li><a href="#links" class="nav-link">/links</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <section id="home" class="hero reveal">
+            <h1 id="scramble-title" data-value="ZeGMane">ZeGMane</h1>
+            <div class="tagline">РАЗРАБОТКА &bull; ESP32 &bull; СБОРКА ПК &bull; ЭДИТЫ</div>
+            <p>Добро пожаловать на мою страницу. Я совмещаю разработку и создание контента: пишу программы, проектирую и собираю железные проекты на ESP32, а также делюсь опытом сборки мощных и сбалансированных ПК на YouTube. В свободное от кода и паяльника время делаю эдиты для TikTok. Этот сайт я полностью написал самостоятельно — без использования нейросетей.</p>
+        </section>
+
+
+        <section id="video" class="video-section reveal">
+            <div class="section-label">
+                <span>Избранное видео</span>
+                <span class="video-badge">Новое</span>
+            </div>
+            
+            <div class="video-glow-wrapper">
+                <div class="video-container">
+                    <iframe 
+                        src="https://www.youtube.com/embed/n4AodnePrz4" 
+                        title="КУПИЛ КОМП ЗА 2К рублей и сделал апгрейд" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+            <p class="video-caption">КУПИЛ КОМП ЗА 2К рублей и сделал апгрейд (Xeon E3-1220 + RX 580 8GB)</p>
+        </section>
+
+
+        <section id="links" class="links-section reveal">
+            <div class="section-label">
+                <span>Ссылки</span>
+            </div>
+
+            <div class="links-list">
+
+                <a href="https://t.me/ZeGMane_TGC" target="_blank" rel="noopener noreferrer" class="btn glow-card">
+                    <div class="card-left">
+                        <div class="icon-box">
+                            <i data-lucide="send"></i>
+                        </div>
+                    </div>
+                    <div class="card-center">
+                        <p class="btn-title">TELEGRAM CHANNEL</p>
+                        <p class="btn-sub">Эксклюзивная информация</p>
+                    </div>
+                    <div class="card-right">
+                        <div class="arrow-line"></div>
+                        <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                    </div>
+                </a>
+
+
+                <a href="https://www.youtube.com/@ZeGMane" target="_blank" rel="noopener noreferrer" class="btn glow-card">
+                    <div class="card-left">
+                        <div class="icon-box">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path>
+                                <path d="m10 15 5-3-5-3z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card-center">
+                        <p class="btn-title">YOUTUBE</p>
+                        <p class="btn-sub">Сборка компьютеров</p>
+                    </div>
+                    <div class="card-right">
+                        <div class="arrow-line"></div>
+                        <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                    </div>
+                </a>
+
+                
+                <a href="https://www.tiktok.com/@zegmane" target="_blank" rel="noopener noreferrer" class="btn glow-card">
+                    <div class="card-left">
+                        <div class="icon-box">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card-center">
+                        <p class="btn-title">TIKTOK</p>
+                        <p class="btn-sub">Динамичные эдиты и короткие нарезки</p>
+                    </div>
+                    <div class="card-right">
+                        <div class="arrow-line"></div>
+                        <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                    </div>
+                </a>
+
+                <a href="https://www.donationalerts.com/r/zegmane" target="_blank" rel="noopener noreferrer" class="btn glow-card">
+                    <div class="card-left">
+                        <div class="icon-box">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 4h6a7 7 0 0 1 0 16H6V4z"></path>
+                                <path d="M10 12h4"></path>
+                                <path d="m12 10 2 2-2 2"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card-center">
+                        <p class="btn-title">DONATIONALERTS</p>
+                        <p class="btn-sub">Поддержать проект и новые сборки</p>
+                    </div>
+                    <div class="card-right">
+                        <div class="arrow-line"></div>
+                        <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2026 ZeGMane. Все права защищены.</p>
+    </footer>
+
+    <!-- Иконки и основной скрипт -->
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="/js/main.js"></script>
+</body>
+</html>
