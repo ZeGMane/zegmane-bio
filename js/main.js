@@ -81,3 +81,4 @@ window.addEventListener('scroll', () => {
         }
     });
 });
+document.getElementById('current-year').textContent = new Date().getFullYear();
